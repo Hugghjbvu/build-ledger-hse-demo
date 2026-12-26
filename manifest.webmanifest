@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Build Ledger — HSE Management System",
+  "short_name": "Build Ledger HSE",
+  "description": "Manage HSE projects, prepare controlled documents, run BOQ analysis, and review print packages offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

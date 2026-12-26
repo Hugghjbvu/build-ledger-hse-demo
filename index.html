@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Build Ledger — HSE Management System</title>
+    <meta
+      name="description"
+      content="Manage HSE projects, prepare documents and review print packages offline."
+    />
+    <meta property="og:title" content="Build Ledger — HSE Management System" />
+    <meta
+      property="og:description"
+      content="Manage HSE projects, prepare documents and review print packages offline."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#1d4ed8" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Build Ledger HSE" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <script>
+      (function () {
+        try {
+          var key = new URLSearchParams(location.search).get('hseDemo') === '1' ? 'buildledger_demo_' : 'buildledger_hse_';
+          var pref = localStorage.getItem(key + 'theme_mode') || 'light';
+          var isDark =
+            pref === 'dark' ||
+            (pref === 'system' &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+          var density = localStorage.getItem(key + 'density');
+          if (density === 'compact') {
+            document.documentElement.classList.add('hse-density-compact');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-BLzFURZO.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-DUjHZjTj.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DlaAJKJE.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
